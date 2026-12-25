@@ -9,7 +9,7 @@ require (
 	github.com/open-feature/go-sdk v1.17.0
 	github.com/open-feature/go-sdk-contrib/providers/flagsmith v0.1.6
 	github.com/sartim/storemesh-product-service v0.0.0
-	google.golang.org/grpc v1.83.1
+	google.golang.org/grpc v1.83.2
 	google.golang.org/protobuf v1.36.12
 	storemesh-order-service v0.0.0
 	storemesh-user-service v0.0.0
@@ -23,7 +23,7 @@ require (
 	github.com/itlightning/dateparse v0.2.1 // indirect
 	github.com/ohler55/ojg v1.28.1 // indirect
 	go.uber.org/mock v0.6.0 // indirect
-	golang.org/x/net v0.57.0 // indirect
+	golang.org/x/net v0.58.0 // indirect
 	golang.org/x/sys v0.47.0 // indirect
 	golang.org/x/text v0.41.0 // indirect
 	google.golang.org/genproto/googleapis/api v0.0.0-20260803160001-6ac0973c030d // indirect
